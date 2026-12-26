@@ -1,1 +1,1 @@
-$(cat /tmp/vision.js)
+PLACEHOLDER_WILL_REPLACE
